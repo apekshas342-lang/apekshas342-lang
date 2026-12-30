@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I’m Apeksha! 👋
 
-<!--
-**apekshas342-lang/apekshas342-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computing science student at the university of the west of Scotland 
 
-Here are some ideas to get you started:
+☁️ Aspiring Cloud & Data Professional 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Interested in Business Intelligence and Data Engineering 
+
+## 🌱 Currently Learning 
+- cloud computing and AWS
+- SQL and Python
+- Microsoft Power BI
+- Data Engineering Fundamentals
+
+## 💻 Academic Experience 
+- Datbase Design and Management
+- Python Programming
+- Data Analysis and Visualisation
+- Machine Learning
+- Computer Networking
+
+## 🎯 Career Goals 
+- Gain practical industry experience
+- Build cloud and data driven projects
+- Develop professional certifications
+- Pursue a career in Cloud, Data and Business Intelligence
+
+## ✨ About Me 
+Passionate about tech, quick adaptations to anything with eager mind and meaning business insight. 
